@@ -97,7 +97,7 @@
 
 
 ### 国際会議論文（査読あり）
-1. Masato Miyata, Yusuke Arai: Development of an LLM-Integrated Energy-Efficient Design Support Tool Using a Large-Scale Building Specification Dataset, The 6th Asia Conference of International Building Performance Simulation Association 2026, 2026.11
+1. Masato Miyata, Yusuke Arai: Development of an LLM-Integrated Energy-Efficient Design Support Tool Using a Large-Scale Building Specification Dataset, The 6th Asia Conference of International Building Performance Simulation Association 2026, 2026.11, [https://publications.ibpsa.org/conference/paper/?id=asim2026_167](https://publications.ibpsa.org/conference/paper/?id=asim2026_167)
 1. Masato Miyata, Yasuhiro Miki, Shigeki Nishizawa: ZEB Retrofit Planning Methodology for Existing Office Buildings Using Building Energy Simulation, Building Simulation 2025, 2025.8
 1. Funa Shibahara, Kozo Takase, Tatsuhiko Nakao, Nozomu Yoshizawa, Koichiro Saito, Makoto Satoh, Yoshihiko Akamine, Shigeki Nishizawa, Keiichiro Taniguchi, Masato Miyata: Evaluation of the solar shading of various combinations of shading materials and blinds, The 5th Asia Conference of International Building Performance Simulation Association 2024, 2024.12
 1. Masato Miyata, Yasuhiro Miki, Shigeki Nishizawa: ZEB Retrofit Planning Methodology for Existing Office Buildings Using Building Energy Simulation, The 5th Asia Conference of International Building Performance Simulation Association 2024, 2024.12
@@ -544,6 +544,7 @@
 1. 松下直幹, LEE Je Hyeon, 吉田健一, 赤司泰義, 住吉大輔, 宮田征門: 大学施設における空調用熱源システムのコミッショニング,都市・建築学研究 九州大学大学院人間環境学研究院紀要, No.16, pp.119-124, 2009
 
 ## 依頼/招待講演（業界団体等）
+1. 大阪府・おおさか環境にやさしい建築セミナー：設計実態データから読み解くZEBの現在地と実現のポイント, 2026.11.30
 1. 一般社団法人板硝子協会 第28回板ガラスフォーラム： ビルの省エネ・脱炭素施策の最新動向と窓ガラスへの期待, 2026.6.12
 2. 日本建築センターセミナー・設備設計シリーズ（空調設備編）： エネルギー消費性能の評価, 2026.2.25
 3. 日本建築センターセミナー・設備設計シリーズ（空調設備編）： エネルギー消費性能の評価, 2025.2.21
@@ -596,46 +597,51 @@
 50. 建築設備技術者協会 講習会 '取り組んでみた省エネ手法'：ビルの新しい省エネルギー 判断基準の策定にむけて - 空調システムのエネルギー消費量 簡略計算法の概要, 2011.10.26
 51. 建築設備コミッショニング協会 東京講演会：ビルの新しい省エネルギー判断基準の策定に向けて, 2011.5.19
 
-## 講義（教育機関、市民会議等）
-1. あすか倶楽部：意外と知らない、住宅やビルで使われるエネルギー ～ 暮らしを支えるエネルギーと省エネの工夫 ～, 第259回定例会, 2026.11.21
-1. つくば市立吾妻中学校（中学１年生）：つくばスタイル科「私たちの学校環境改善プロジェクト」～調査データの活用方法～, 2026.6.22
-2. つくば科学出前レクチャー（小学２年生）: 今日からやろう！お家や学校でできるエコアクション, 2025.9.12
-3. 芝浦工業大学 環境・都市基礎演習：日本における非住宅建築物の省エネルギー化施策の最新動向, 2025.11.17
+## 講義（大学）
+1. 芝浦工業大学 環境・都市基礎, 環境・都市基礎演習：日本における非住宅建築物の省エネルギー化施策の最新動向, 2026.12.8
+2. 芝浦工業大学 環境・都市基礎演習：日本における非住宅建築物の省エネルギー化施策の最新動向, 2025.11.17
+3. 芝浦工業大学 環境・都市基礎演習：日本における非住宅建築物の省エネルギー化施策の最新動向, 2024.11.25
+4. 芝浦工業大学 環境・都市基礎演習：日本における非住宅建築物の省エネルギー化施策の最新動向, 2023.11.30
+5. 神戸大学 熱環境計画A： 建築物のカーボンニュートラル化に関する政策検討の最前線 クラウドを活用した省エネ性能評価とビッグデータ収集, 2022.11.21
+6. 東京大学 環境調整工学特論 2018年度： 建築物のエネルギー消費性能の定量的評価, 2018.6.26
+7. 東京大学 建築環境特論 2017年度：究極の省エネルギー建築物を設計するために必要な3つのこと, 2017.5.12
+8. 東京大学 建築環境特論 2016年度：究極の省エネルギー建築物を設計するために必要な3つのこと, 2016.5.13
+9. 東京大学 建築環境特論 2015年度：究極の省エネルギー建築物を設計するために必要な3つのこと, 2015.7.10,
+10. 工学院大学 建築学部まちづくり学科 建築学特別講義 2015年度：究極の省エネルギー建築物を設計するために必要な3つのこと, 2015.6.5
+
+## 出前講座（教育機関、市民会議等）
+1. あすか倶楽部：意外と知らない、住宅やビルで使われるエネルギー ～ 暮らしを支えるエネルギーと省エネの工夫 ～, 第259回定例会, 2026.11.21
+2. つくば市立吾妻中学校（中学１年生）：つくばスタイル科「私たちの学校環境改善プロジェクト」～調査データの活用方法～, 2026.6.22
+3. つくば科学出前レクチャー（小学２年生）: 今日からやろう！お家や学校でできるエコアクション, 2025.9.12
 4. つくば市立島名小学校 つくば科学出前レクチャー（小学２年生）: 今日からやろう！お家や学校でできるエコアクション, 2025.9.12
 5. つくば市立並木小学校 つくば科学出前レクチャー（小学２年生）: 今日からやろう！お家や学校でできるエコアクション, 2025.9.10 
 6. 島根県飯南町令和7年度まちづくり講演会：今日からやろう！お家や学校でできるエコアクション, 2025.8.2
 7.  つくば市立上郷小学校 つくば科学出前レクチャー（小学６年生）: 今日からやろう！お家や学校でできるエコアクション, 2025.7.14
 8.  松戸市環境未来会議・令和7年度第2回会議：住まいの省エネルギー（住宅設備編）, 2025.7.13
 9.  つくば市立九重小学校 つくば科学出前レクチャー（小学２年生）: 今日からやろう！お家や学校でできるエコアクション, 2025.2.12
-10. 芝浦工業大学 環境・都市基礎演習：日本における非住宅建築物の省エネルギー化施策の最新動向, 2024.11.25
-11. つくば市立並木小学校 つくば科学出前レクチャー（小学２年生）: 今日からやろう！お家や学校でできるエコアクション, 2024.7.17
-12. つくば市立九重小学校 つくば科学出前レクチャー（小学２年生）: 今日からやろう！お家や学校でできるエコアクション, 2023.12.4
-13. 芝浦工業大学 環境・都市基礎演習：日本における非住宅建築物の省エネルギー化施策の最新動向, 2023.11.30
-14. つくば市 気候市民会議つくば第3回会議「住まい・建物」, 非住宅建築物の省エネ化・カーボンニュートラル化, 2023.10.15, [つくば市ホームページ](https://www.city.tsukuba.lg.jp/soshikikarasagasu/seikatsukankyobukankyoseisakuka/gyomuannai/1/1/CAT/16923.html)
-15. つくば市立並木小学校 つくば科学出前レクチャー（小学２年生）: たてもの（おうち、学校）でつかうエネルギー, 2023.10.11
-16. つくば市立大曽根小学校 つくば市R8 アイデアソン実証事業 地域交流会（大曽根・花畑・筑穂マスター）: たてものでつかうエネルギー, 2022.12.10
-17. 神戸大学 熱環境計画A： 建築物のカーボンニュートラル化に関する政策検討の最前線 クラウドを活用した省エネ性能評価とビッグデータ収集, 2022.11.21
-18. イオンリテール イオン下妻店（出前講座） ：たてものでつかう エネルギー, 2018.8.6
-19. 東京大学 環境調整工学特論 2018年度： 建築物のエネルギー消費性能の定量的評価, 2018.6.26
-20. 東京大学 建築環境特論 2017年度：究極の省エネルギー建築物を設計するために必要な3つのこと, 2017.5.12
-21. 東京大学 建築環境特論 2016年度：究極の省エネルギー建築物を設計するために必要な3つのこと, 2016.5.13
-22. 東京大学 建築環境特論 2015年度：究極の省エネルギー建築物を設計するために必要な3つのこと, 2015.7.10,
-23. 工学院大学 建築学部まちづくり学科 建築学特別講義 2015年度：究極の省エネルギー建築物を設計するために必要な3つのこと, 2015.6.5
-24. つくばエキスポセンター ミニ講演（出前講座）：住まいで使うエネルギーについて, 2013.11.23
-25. つくば市立手代木南小学校（出前講座）：住まいで使うエネルギー, 2013.7.26
+10. つくば市立並木小学校 つくば科学出前レクチャー（小学２年生）: 今日からやろう！お家や学校でできるエコアクション, 2024.7.17
+11. つくば市立九重小学校 つくば科学出前レクチャー（小学２年生）: 今日からやろう！お家や学校でできるエコアクション, 2023.12.4
+12. つくば市 気候市民会議つくば第3回会議「住まい・建物」, 非住宅建築物の省エネ化・カーボンニュートラル化, 2023.10.15, [つくば市ホームページ](https://www.city.tsukuba.lg.jp/soshikikarasagasu/seikatsukankyobukankyoseisakuka/gyomuannai/1/1/CAT/16923.html)
+13. つくば市立並木小学校 つくば科学出前レクチャー（小学２年生）: たてもの（おうち、学校）でつかうエネルギー, 2023.10.11
+14. つくば市立大曽根小学校 つくば市R8 アイデアソン実証事業 地域交流会（大曽根・花畑・筑穂マスター）: たてものでつかうエネルギー, 2022.12.10
+15. イオンリテール イオン下妻店（出前講座） ：たてものでつかう エネルギー, 2018.8.6
+16. つくばエキスポセンター ミニ講演（出前講座）：住まいで使うエネルギーについて, 2013.11.23
+17. つくば市立手代木南小学校（出前講座）：住まいで使うエネルギー, 2013.7.26
 
 ## 基調講演・講義（国際ワークショップ等）
+1. ASEAN Japan Energy Efficiency Partnership, Energy Conservation Workshop (ECAP39): Building Energy Code for Commercial Buildings in Japan, 2026.12.9
 1. Asim2026 Workshop, Zero Energy Building Trends in Asian Countries: Advancing ZEB in Japan: Building Energy Code and Life-Cycle Carbon Assessment, 2026.11.18
 1. BEC IN16: Energy Performance Simulation Program for Building Energy Code Compliance in Japan, 2026.10.29
-2. Toward Zero Energy Buildings in Indonesia, Standard Japanese Simulation System for ZEB (WEBPRO) and Analysis of the Accumulated Data, 2025.7.23
-3. JICA Jordan ZEB ZEH Training Tour Program, Building Energy Code for Commercial Buildings in Japan, 2025.7.10
-4. ASim2024 Plenary "Challenges and Perspectives for the Futures": Advancing Building Energy Regulations in Japan Through Energy Simulation, 2024.12.10
-5. ASEAN Japan Energy Efficiency Partnership, Energy Conservation Workshop (ECAP33): Building Energy Code for Commercial Buildings in Japan, 2024.10.28
-6. ASEAN Japan Energy Efficiency Partnership, Energy Conservation Workshop (ECAP32): Building Energy Standard for Commercial Buildings in Japan, 2023.12.11
-7. AOTS（海外産業人材育成協会）, The Workshop on Dissemination and Promotion of ZEB and ZEB Family Concept, Features and Characteristics of Building Energy Standards for Commercial Buildings, 2019.1.30
-8. AOTS（海外産業人材育成協会）, Dissemination and Promotion of ZEB and ZEB Family concept: Features and Characteristics of Building Energy Standards for Commercial Buildings, 2017.12.20
-9. ASEAN ECAP9 SEforALL Workshop: Features and Characteristics of New Building Energy Standards of Japan, 2017.2.14
-10. APEC Workshop on Net Zero Energy Building: New Energy Standard for Commercial Buildings in Japan and its application to NZEB design, 2013.10.30
+2. ASEAN Japan Energy Efficiency Partnership, Energy Conservation Workshop (ECAP36): Building Energy Code for Commercial Buildings in Japan, 2025.10.29
+3. Toward Zero Energy Buildings in Indonesia, Standard Japanese Simulation System for ZEB (WEBPRO) and Analysis of the Accumulated Data, 2025.7.23
+4. JICA Jordan ZEB ZEH Training Tour Program, Building Energy Code for Commercial Buildings in Japan, 2025.7.10
+5. ASim2024 Plenary "Challenges and Perspectives for the Futures": Advancing Building Energy Regulations in Japan Through Energy Simulation, 2024.12.10
+6. ASEAN Japan Energy Efficiency Partnership, Energy Conservation Workshop (ECAP33): Building Energy Code for Commercial Buildings in Japan, 2024.10.28
+7. ASEAN Japan Energy Efficiency Partnership, Energy Conservation Workshop (ECAP32): Building Energy Standard for Commercial Buildings in Japan, 2023.12.11
+8. AOTS（海外産業人材育成協会）, The Workshop on Dissemination and Promotion of ZEB and ZEB Family Concept, Features and Characteristics of Building Energy Standards for Commercial Buildings, 2019.1.30
+9. AOTS（海外産業人材育成協会）, Dissemination and Promotion of ZEB and ZEB Family concept: Features and Characteristics of Building Energy Standards for Commercial Buildings, 2017.12.20
+10. ASEAN ECAP9 SEforALL Workshop: Features and Characteristics of New Building Energy Standards of Japan, 2017.2.14
+11. APEC Workshop on Net Zero Energy Building: New Energy Standard for Commercial Buildings in Japan and its application to NZEB design, 2013.10.30
 
 ## 記者発表
 1. オフィスビル等の省エネ性能に関する最新調査結果を公表. ～基準強化を受け、大規模建築物の省エネ性能が大幅に向上～, 2026.1.28, [https://www.nilim.go.jp/lab/bcg/kisya/journal/kisya20260128.pdf](https://www.nilim.go.jp/lab/bcg/kisya/journal/kisya20260128.pdf)
