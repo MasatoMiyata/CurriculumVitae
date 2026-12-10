@@ -31,10 +31,8 @@ extra:
       url: https://jglobal.jst.go.jp/detail?JGLOBAL_ID=201901005498858578
     - label: 国総研
       url: https://www.nilim.go.jp/
-      secondary: true
     - label: GitHub
       url: &github_profile https://github.com/MasatoMiyata
-      secondary: true
   social:
     - icon: fontawesome/brands/github
       link: *github_profile
