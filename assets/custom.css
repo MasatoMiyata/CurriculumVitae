@@ -1,3 +1,109 @@
+[data-md-color-scheme="default"] {
+  --md-default-bg-color: #eaf0f8;
+  --md-default-bg-color--light: #eaf0f8b3;
+  --md-default-bg-color--lighter: #eaf0f84d;
+  --md-default-bg-color--lightest: #eaf0f81f;
+  --md-accent-fg-color: #304379;
+  --md-accent-fg-color--transparent: #3043791a;
+}
+
+.md-header {
+  --md-accent-fg-color: #dce6ff;
+
+  color: #fff;
+  background-color: #344a87;
+}
+
+.cv-quick-links {
+  list-style: none;
+}
+
+.cv-quick-links a {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: .3em;
+  border-radius: .3rem;
+  font-size: .7rem;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.cv-quick-links a:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 1px;
+}
+
+.cv-quick-links--header {
+  display: none;
+  flex-shrink: 0;
+  align-items: center;
+  gap: .15rem;
+  margin: 0 .4rem 0 0;
+  padding: 0;
+}
+
+.cv-quick-links--header a {
+  min-height: 1.75rem;
+  padding: .3rem .6rem;
+  color: #fff;
+}
+
+.cv-quick-links--header li:first-child a {
+  box-shadow: inset 0 0 0 1px #ffffff55;
+}
+
+.cv-quick-links--header .cv-quick-links__secondary a {
+  color: #dce6ff;
+}
+
+.cv-quick-links--header li:not(.cv-quick-links__secondary) + .cv-quick-links__secondary {
+  margin-inline-start: .6rem;
+}
+
+.cv-quick-links--header a:is(:hover, :focus-visible) {
+  background-color: #ffffff22;
+}
+
+.cv-quick-links--drawer {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: .2rem;
+  margin: .25rem .6rem .4rem;
+  padding: 0 0 .35rem;
+  border-bottom: 1px solid var(--md-default-fg-color--lightest);
+}
+
+.cv-quick-links--drawer a {
+  min-height: 2.2rem;
+  padding: .3rem .25rem;
+  color: var(--md-accent-fg-color);
+  background-color: var(--md-accent-fg-color--transparent);
+}
+
+.cv-quick-links--drawer .cv-quick-links__secondary a {
+  background-color: transparent;
+}
+
+.cv-quick-links--drawer a:is(:hover, :focus-visible) {
+  background-color: var(--md-default-fg-color--lightest);
+}
+
+/* Match Zensical's breakpoint for the persistent left sidebar. */
+@media screen and (min-width: 76.25em) {
+  .cv-quick-links--header {
+    display: flex;
+  }
+
+  .cv-quick-links--drawer {
+    display: none;
+  }
+
+  .md-sidebar--primary .md-nav--secondary .md-nav__link {
+    padding-block: .15rem;
+  }
+}
+
 .md-content h1 {
   font-size: 2em;
 }
