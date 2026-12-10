@@ -1,10 +1,11 @@
-site_name: Masato Miyata (宮田 征門)
-site_description: 宮田征門の履歴書です。
+site_name: 宮田 征門（Masato Miyata）
+site_description: 宮田 征門（Masato Miyata）の履歴書です。
 site_url: https://masatomiyata.github.io/CurriculumVitae/
 
 theme:
   name: material
   variant: modern
+  custom_dir: overrides
   language: ja
   icon:
     logo: material/school
@@ -48,4 +49,4 @@ markdown_extensions:
       noclasses: true
       
 # Copyright
-copyright: 'Copyright© 2019-2025 : Masato Miyata'
+copyright: 'Copyright© 2019-2025 : 宮田 征門（Masato Miyata）'

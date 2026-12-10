@@ -1,4 +1,8 @@
-# 宮田 征門, Masato Miyata { #_1 }
+---
+template: home.html
+---
+
+# 宮田 征門（Masato Miyata） { #_1 }
 
 ## 略歴
 
