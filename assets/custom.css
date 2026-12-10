@@ -53,14 +53,6 @@
   box-shadow: inset 0 0 0 1px #ffffff55;
 }
 
-.cv-quick-links--header .cv-quick-links__secondary a {
-  color: #dce6ff;
-}
-
-.cv-quick-links--header li:not(.cv-quick-links__secondary) + .cv-quick-links__secondary {
-  margin-inline-start: .6rem;
-}
-
 .cv-quick-links--header a:is(:hover, :focus-visible) {
   background-color: #ffffff22;
 }
@@ -78,11 +70,10 @@
   min-height: 2.2rem;
   padding: .3rem .25rem;
   color: var(--md-accent-fg-color);
-  background-color: var(--md-accent-fg-color--transparent);
 }
 
-.cv-quick-links--drawer .cv-quick-links__secondary a {
-  background-color: transparent;
+.cv-quick-links--drawer :first-child > a {
+  background-color: var(--md-accent-fg-color--transparent);
 }
 
 .cv-quick-links--drawer a:is(:hover, :focus-visible) {
