@@ -3,10 +3,13 @@
     {% for link in config.extra.quick_links %}
       <li{% if link.secondary %} class="cv-quick-links__secondary"{% endif %}>
         {% if link.section %}
-          <a href="{{ nav.homepage.url | url }}#{{ link.section }}">{{ link.label }}</a>
+          {% set href = (nav.homepage.url | url) ~ "#" ~ link.section %}
         {% else %}
-          <a href="{{ link.url }}">{{ link.label }} <span aria-hidden="true">↗</span></a>
+          {% set href = link.url %}
         {% endif %}
+        <a href="{{ href }}" target="_blank" rel="noopener noreferrer">
+          {{ link.label }}{% if not link.section %} <span aria-hidden="true">↗</span>{% endif %}
+        </a>
       </li>
     {% endfor %}
   </ul>

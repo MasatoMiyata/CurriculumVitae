@@ -29,6 +29,7 @@ template: home.html
     * [Builelib](https://builelib.net/)（Building Energy-modeling Library）の開発
     * 動的負荷計算ソフトpyHASPの開発
     * AIを活用したビルエネルギーモデリング支援技術の開発
+* [非住宅建築物の外皮・設備設計仕様の実態分析](https://www.nilim.go.jp/lab/ieg/webpro-data.html){ target="_blank" rel="noopener noreferrer" }
 * 建築設備システムの省エネルギー
     * 非住宅建築物の省エネルギー基準のための一次エネルギー消費量の計算手法の開発
     * 個別分散型空調システムの入出力特性の実態解明
