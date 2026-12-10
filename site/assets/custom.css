@@ -58,9 +58,7 @@
 }
 
 .cv-quick-links--header li:not(.cv-quick-links__secondary) + .cv-quick-links__secondary {
-  margin-inline-start: .3rem;
-  padding-inline-start: .3rem;
-  border-inline-start: 1px solid #ffffff40;
+  margin-inline-start: .6rem;
 }
 
 .cv-quick-links--header a:is(:hover, :focus-visible) {
