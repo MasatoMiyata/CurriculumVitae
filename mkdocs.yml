@@ -19,7 +19,7 @@ theme:
     - navigation.instant  # ページ遷移を高速化
     - navigation.top
   font:
-    text: Roboto       # 本文用フォント
+    text: Noto Sans JP # 本文・見出し用フォント
     code: Roboto Mono  # コードブロック用フォント
 
 extra:
@@ -30,8 +30,6 @@ extra:
 
 extra_css:
   - assets/custom.css
-  - https://fonts.googleapis.com/css?family=Roboto:400,700&display=swap
-  - https://fonts.googleapis.com/css?family=Roboto+Mono:400,700&display=swap
 
 plugins:
   - search:
