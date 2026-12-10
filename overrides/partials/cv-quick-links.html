@@ -1,0 +1,13 @@
+{% if config.extra.quick_links %}
+  <ul class="cv-quick-links cv-quick-links--{{ placement }}" aria-label="研究関連リンク">
+    {% for link in config.extra.quick_links %}
+      <li{% if link.secondary %} class="cv-quick-links__secondary"{% endif %}>
+        {% if link.section %}
+          <a href="{{ nav.homepage.url | url }}#{{ link.section }}">{{ link.label }}</a>
+        {% else %}
+          <a href="{{ link.url }}">{{ link.label }} <span aria-hidden="true">↗</span></a>
+        {% endif %}
+      </li>
+    {% endfor %}
+  </ul>
+{% endif %}
