@@ -1,0 +1,9 @@
+[project]
+name = "miyata-cv"
+version = "0.1.0"
+description = "Curriculum vitae site for Masato Miyata"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "zensical==0.1.6",
+]

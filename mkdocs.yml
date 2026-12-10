@@ -1,15 +1,16 @@
 site_name: Masato Miyata (宮田 征門)
 site_description: 宮田征門の履歴書です。
-site_url: https://builelib.net/CV/
+site_url: https://masatomiyata.github.io/CurriculumVitae/
 
 theme:
   name: material
+  variant: classic
   language: ja
   icon:
     logo: material/school
     repo: fontawesome/brands/git-alt
   palette:
-    - schema: default
+    - scheme: default
       primary: teal
       accent: red
       toggle:
