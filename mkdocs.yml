@@ -4,24 +4,15 @@ site_url: https://masatomiyata.github.io/CurriculumVitae/
 
 theme:
   name: material
-  variant: classic
+  variant: modern
   language: ja
   icon:
     logo: material/school
     repo: fontawesome/brands/git-alt
   palette:
-    - scheme: default
-      primary: teal
-      accent: red
-      toggle:
-        icon: material/brightness-7
-        name: Switch to dark mode
-    - scheme: slate
-      primary: teal
-      accent: red
-      toggle:
-        icon: material/brightness-4
-        name: Switch to light mode
+    scheme: default
+    primary: indigo
+    accent: custom
   features:
     - toc.integrate     # 目次を右側ではなく、ページ内に表示
     - navigation.expand   # サイドバーのナビゲーションを展開
@@ -41,6 +32,10 @@ extra_css:
   - assets/custom.css
   - https://fonts.googleapis.com/css?family=Roboto:400,700&display=swap
   - https://fonts.googleapis.com/css?family=Roboto+Mono:400,700&display=swap
+
+plugins:
+  - search:
+      enabled: false
 
 markdown_extensions:
   - toc:

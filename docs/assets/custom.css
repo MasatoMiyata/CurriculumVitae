@@ -1,3 +1,19 @@
+[data-md-color-scheme="default"] {
+  --md-default-bg-color: #eaf0f8;
+  --md-default-bg-color--light: #eaf0f8b3;
+  --md-default-bg-color--lighter: #eaf0f84d;
+  --md-default-bg-color--lightest: #eaf0f81f;
+  --md-accent-fg-color: #304379;
+  --md-accent-fg-color--transparent: #3043791a;
+}
+
+.md-header {
+  --md-accent-fg-color: #dce6ff;
+
+  color: #fff;
+  background-color: #344a87;
+}
+
 .md-content h1 {
   font-size: 2em;
 }
