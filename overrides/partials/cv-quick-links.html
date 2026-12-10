@@ -7,7 +7,7 @@
         {% else %}
           {% set href = link.url %}
         {% endif %}
-        <a href="{{ href }}"{% if not link.section %} target="_blank" rel="noopener noreferrer"{% endif %}>
+        <a href="{{ href }}"{% if link.section %} class="cv-quick-links__section"{% else %} target="_blank" rel="noopener noreferrer"{% endif %}>
           {{ link.label }}{% if not link.section %} <span aria-hidden="true">↗</span>{% endif %}
         </a>
       </li>

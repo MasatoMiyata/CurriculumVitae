@@ -25,6 +25,8 @@ theme:
 
 extra:
   quick_links:
+    - label: 略歴
+      section: _2
     - label: 研究業績
       section: _8
     - label: 研究者情報

@@ -49,7 +49,7 @@
   color: #fff;
 }
 
-.cv-quick-links--header li:first-child a {
+.cv-quick-links--header .cv-quick-links__section {
   box-shadow: inset 0 0 0 1px #ffffff55;
 }
 
@@ -72,7 +72,7 @@
   color: var(--md-accent-fg-color);
 }
 
-.cv-quick-links--drawer :first-child > a {
+.cv-quick-links--drawer .cv-quick-links__section {
   background-color: var(--md-accent-fg-color--transparent);
 }
 
