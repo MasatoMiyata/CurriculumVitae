@@ -110,7 +110,7 @@ template: home.html
 
 ### 国際会議論文（査読あり）
 
-1. Masato Miyata, Yusuke Arai: Development of an LLM-Integrated Energy-Efficient Design Support Tool Using a Large-Scale Building Specification Dataset, The 6th Asia Conference of International Building Performance Simulation Association 2026, 2026.11, [https://doi.org/10.26868/30805880.2026.167](https://doi.org/10.26868/30805880.2026.167)
+1. Masato Miyata, Yusuke Arai: Development of an LLM-Integrated Energy-Efficient Design Support Tool Using a Large-Scale Building Specification Dataset, The 6th Asia Conference of International Building Performance Simulation Association 2026, pp. 163-170, 2026.11, [https://doi.org/10.26868/30805880.2026.167](https://doi.org/10.26868/30805880.2026.167)
 2. Masato Miyata, Yasuhiro Miki, Shigeki Nishizawa: ZEB Retrofit Planning Methodology for Existing Office Buildings Using Building Energy Simulation, Building Simulation 2025, 2025.8, [https://doi.org/10.26868/25222708.2025.1542](https://doi.org/10.26868/25222708.2025.1542)
 3. Funa Shibahara, Kozo Takase, Tatsuhiko Nakao, Nozomu Yoshizawa, Koichiro Saito, Makoto Satoh, Yoshihiko Akamine, Shigeki Nishizawa, Keiichiro Taniguchi, Masato Miyata: Evaluation of the solar shading of various combinations of shading materials and blinds, The 5th Asia Conference of International Building Performance Simulation Association 2024, 2024.12, [https://doi.org/10.69357/asim2024.1214](https://doi.org/10.69357/asim2024.1214)
 1. Masato Miyata, Yasuhiro Miki, Shigeki Nishizawa: ZEB Retrofit Planning Methodology for Existing Office Buildings Using Building Energy Simulation, The 5th Asia Conference of International Building Performance Simulation Association 2024, 2024.12, [https://doi.org/10.69357/asim2024.1233](https://doi.org/10.69357/asim2024.1233)
@@ -652,23 +652,24 @@ template: home.html
 
 ## 出前講座（教育機関、市民会議等）
 
-1. あすか倶楽部 第259回定例会：意外と知らない、住宅やビルで使われるエネルギー ～暮らしを支えるエネルギーと省エネの工夫～、2026年11月21日
-1. つくば市立吾妻中学校（中学1年生）：つくばスタイル科「私たちの学校環境改善プロジェクト」～調査データの活用方法～、2026年6月22日
-1. つくば科学出前レクチャー（小学2年生）：今日からやろう！お家や学校でできるエコアクション、2025年9月12日
-1. つくば市立島名小学校 つくば科学出前レクチャー（小学2年生）：今日からやろう！お家や学校でできるエコアクション、2025年9月12日
-1. つくば市立並木小学校 つくば科学出前レクチャー（小学2年生）：今日からやろう！お家や学校でできるエコアクション、2025年9月10日
-1. 島根県飯南町令和7年度まちづくり講演会：今日からやろう！お家や学校でできるエコアクション、2025年8月2日
-1. つくば市立上郷小学校 つくば科学出前レクチャー（小学6年生）：今日からやろう！お家や学校でできるエコアクション、2025年7月14日
-1. 松戸市環境未来会議・令和7年度第2回会議：住まいの省エネルギー（住宅設備編）、2025年7月13日
-1. つくば市立九重小学校 つくば科学出前レクチャー（小学2年生）：今日からやろう！お家や学校でできるエコアクション、2025年2月12日
-1. つくば市立並木小学校 つくば科学出前レクチャー（小学2年生）：今日からやろう！お家や学校でできるエコアクション、2024年7月17日
-1. つくば市立九重小学校 つくば科学出前レクチャー（小学2年生）：今日からやろう！お家や学校でできるエコアクション、2023年12月4日
-1. つくば市 気候市民会議つくば第3回会議「住まい・建物」：非住宅建築物の省エネ化・カーボンニュートラル化、2023年10月15日、[つくば市ホームページ](https://www.city.tsukuba.lg.jp/soshikikarasagasu/seikatsukankyobukankyoseisakuka/gyomuannai/1/1/CAT/16923.html)
-1. つくば市立並木小学校 つくば科学出前レクチャー（小学2年生）：たてもの（おうち、学校）でつかうエネルギー、2023年10月11日
-1. つくば市立大曽根小学校 つくば市R8 アイデアソン実証事業 地域交流会（大曽根・花畑・筑穂マスター）：たてものでつかうエネルギー、2022年12月10日
-1. イオンリテール イオン下妻店（出前講座）：たてものでつかうエネルギー、2018年8月6日
-1. つくばエキスポセンター ミニ講演（出前講座）：住まいで使うエネルギーについて、2013年11月23日
-1. つくば市立手代木南小学校（出前講座）：住まいで使うエネルギー、2013年7月26日
+1. つくばエキスポセンター 特別イベント：今日からやろう！お家や学校でできるエコアクション、2026年12月26日
+2. あすか倶楽部 第259回定例会：意外と知らない、住宅やビルで使われるエネルギー ～暮らしを支えるエネルギーと省エネの工夫～、2026年11月21日
+3. つくば市立吾妻中学校（中学1年生）：つくばスタイル科「私たちの学校環境改善プロジェクト」～調査データの活用方法～、2026年6月22日
+4. つくば科学出前レクチャー（小学2年生）：今日からやろう！お家や学校でできるエコアクション、2025年9月12日
+5. つくば市立島名小学校 つくば科学出前レクチャー（小学2年生）：今日からやろう！お家や学校でできるエコアクション、2025年9月12日
+6.  つくば市立並木小学校 つくば科学出前レクチャー（小学2年生）：今日からやろう！お家や学校でできるエコアクション、2025年9月10日
+7.  島根県飯南町令和7年度まちづくり講演会：今日からやろう！お家や学校でできるエコアクション、2025年8月2日
+8.  つくば市立上郷小学校 つくば科学出前レクチャー（小学6年生）：今日からやろう！お家や学校でできるエコアクション、2025年7月14日
+9.  松戸市環境未来会議・令和7年度第2回会議：住まいの省エネルギー（住宅設備編）、2025年7月13日
+10. つくば市立九重小学校 つくば科学出前レクチャー（小学2年生）：今日からやろう！お家や学校でできるエコアクション、2025年2月12日
+11. つくば市立並木小学校 つくば科学出前レクチャー（小学2年生）：今日からやろう！お家や学校でできるエコアクション、2024年7月17日
+12. つくば市立九重小学校 つくば科学出前レクチャー（小学2年生）：今日からやろう！お家や学校でできるエコアクション、2023年12月4日
+13. つくば市 気候市民会議つくば第3回会議「住まい・建物」：非住宅建築物の省エネ化・カーボンニュートラル化、2023年10月15日、[つくば市ホームページ](https://www.city.tsukuba.lg.jp/soshikikarasagasu/seikatsukankyobukankyoseisakuka/gyomuannai/1/1/CAT/16923.html)
+14. つくば市立並木小学校 つくば科学出前レクチャー（小学2年生）：たてもの（おうち、学校）でつかうエネルギー、2023年10月11日
+15. つくば市立大曽根小学校 つくば市R8 アイデアソン実証事業 地域交流会（大曽根・花畑・筑穂マスター）：たてものでつかうエネルギー、2022年12月10日
+16. イオンリテール イオン下妻店（出前講座）：たてものでつかうエネルギー、2018年8月6日
+17. つくばエキスポセンター ミニ講演（出前講座）：住まいで使うエネルギーについて、2013年11月23日
+18. つくば市立手代木南小学校（出前講座）：住まいで使うエネルギー、2013年7月26日
 
 ## 基調講演・講義（国際ワークショップ等）
 
@@ -725,3 +726,8 @@ template: home.html
 1. つくば市PTA連絡協議会 会長、2025年度
 1. つくば市立吾妻学園コミュニティ・スクール協議会 委員、2026年度
 1. つくば市PTA連絡協議会 顧問、2026年度
+
+
+## 講演依頼について
+国土技術政策総合研究所 [出前講座のページ](https://www.nilim.go.jp/lab/bbg/demae/index.html) よりお申し込みください（出前講座 No.29）。
+
